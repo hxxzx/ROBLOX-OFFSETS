@@ -1,7 +1,7 @@
 //-------------------------------------------------------------
 /*  Roblox Version   : version-70bb79661b974de9
-/*  Dumped At        : 01:27 09/12/2026
-/*  Time To Dump     : 5.53s
+/*  Dumped At        : 06:56 09/12/2026
+/*  Time To Dump     : 5.14s
 /*  Total Offsets    : 395
 /* =============================================================
 */
@@ -11,7 +11,7 @@ namespace Offsets
     // TaskScheduler: engine job scheduler (list of running jobs such as Heartbeat, Render, Simulation)
     namespace TaskScheduler
     {
-        inline constexpr uintptr_t Pointer  = 0x8D53038;    // RVA of the global TaskScheduler pointer (module base + value)
+        inline constexpr uintptr_t Pointer  = 0x9AAE938;    // RVA of the global TaskScheduler pointer (module base + value)
         inline constexpr uintptr_t JobStart = 0xC8;         // pointer to the first entry of the job list
         inline constexpr uintptr_t JobEnd   = 0xD0;         // pointer to the end of the job list
         inline constexpr uintptr_t JobName  = 0x18;         // name string inside a job object (for example Heartbeat, RenderJob)
